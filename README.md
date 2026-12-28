@@ -37,6 +37,24 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 # 🛠️ **Featured Projects**
 In this GitHub Repository, I share my hands-on labs, homelab builds, and documented projects focused on repeatable workflows and continuous improvement. 
 
+
+# 🧰 **Troubleshooting & Automation**
+
+## [**PowerShell Toolkit: Windows Troubleshooting**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit)
+11 small scripts that answer support questions like "What happened, and when?" and "Is it the computer, the network, or the other end?" Covers event logs, system health, network checks, and user profiles. — In-Progress
+
+ `Tools: PowerShell, Windows Event Logs, CIM, Registry, SFC/DISM`
+
+## [**Bash Toolkit: Linux Troubleshooting**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-)
+Bash scripts for collecting logs, checking system health, and troubleshooting Linux.
+
+ `Tools: Bash, journalctl, ss, iptables`
+
+📦 [See both toolkits in one place](https://github.com/reyestech/Bash-AND-PowerShell-CML-Toolkit-For-Forensic-Analysis-and-Troubleshooting)
+
+---
+
+
 # 🪟 **Azure Labs** </a>
 ## [**Azure SOC Lab – Sentinel SIEM + Honeynet**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md) 
 Deployed a cloud-based SIEM in Azure using Microsoft Sentinel with a honeynet of vulnerable VMs to attract, capture, and analyze live attacks; Configured detection rules and automated incident response playbooks with Logic Apps.
