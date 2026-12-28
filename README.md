@@ -68,7 +68,7 @@ A cross‑platform CLI toolkit combining PowerShell and Bash scripts for forensi
 
 ---
 
-# 🕵️ **Blueteam: Splunk & Elastic SIEM Investigations** 
+# 🕵️ **Blueteam** 
     
 ## [**Splunk SOC Lab: Website Defacement Analysis & Remediation**](https://github.com/reyestech/Splunk-Web-Site-Defacement) 
 Splunk-based Webattack incident response runbook. Traced attacker path (scanner → Joomla exploit → brute-force → uploaded payload) and documented remediation steps.
@@ -87,7 +87,7 @@ A concise runbook documenting the deployment of an ELK stack for centralized sec
 
 ---
 
-# 🥷 **Penetration Testing Runbooks** 
+# 🥷 **Red Teaming** 
     
 ## [**Recon to Exploitation – Metasploit Pentest**](https://github.com/reyestech/Nmap-Metasploit-Penetration-Testing-Report) 
 An end‑to‑end penetration testing walkthrough covering reconnaissance, exploitation, and post‑exploitation using Nmap and Metasploit.
