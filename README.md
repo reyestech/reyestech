@@ -40,8 +40,8 @@ Deployed a cloud-based SIEM in Azure using Microsoft Sentinel with a honeynet of
 
  `Tools: Microsoft Sentinel, Azure VMs, Logic Apps, PowerShell, KQL`
 
-## [**KQL Queries Sheet – Azure Honeynet Lab**](https://github.com/reyestech/KQL-Queries-Sheet-For-Azure-Honeynet-Lab/edit/main/README.md)
-- [ ] A curated, portfolio‑focused KQL query sheet built for my Azure Honeynet SOC lab, providing reusable hunts and detection examples across Sentinel/Log Analytics to support investigation, validation, and security monitoring.
+
+📦[**KQL Queries Sheet – Azure Honeynet Lab**](https://github.com/reyestech/KQL-Queries-Sheet-For-Azure-Honeynet-Lab/edit/main/README.md) A curated, portfolio‑focused KQL query sheet built for my Azure Honeynet SOC lab, providing reusable hunts and detection examples across Sentinel/Log Analytics to support investigation, validation, and security monitoring.
 
 ## [**Kubernetes on Azure – Multi-Node AKS Cluster & Bare-Metal Migration Runbook**](https://github.com/reyestech/azure-kubernetes-hlab)</p>
 Built and managed a 3-node Kubernetes-AKS cluster to simulate production infrastructure. Implemented pod-level security policies, spod security policies, scaling, and log integration with Microsoft Sentinel. — In-Progress
