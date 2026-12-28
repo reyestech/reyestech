@@ -34,27 +34,6 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 
 ---
 
-# 🛠️ **Featured Projects**
-In this GitHub Repository, I share my hands-on labs, homelab builds, and documented projects focused on repeatable workflows and continuous improvement. 
-
-
-# 🧰 **Troubleshooting & Automation**
-
-## [**PowerShell Toolkit: Windows Troubleshooting**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit)
-11 small scripts that answer support questions like "What happened, and when?" and "Is it the computer, the network, or the other end?" Covers event logs, system health, network checks, and user profiles. — In-Progress
-
- `Tools: PowerShell, Windows Event Logs, CIM, Registry, SFC/DISM`
-
-## [**Bash Toolkit: Linux Troubleshooting**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-)
-Bash scripts for collecting logs, checking system health, and troubleshooting Linux.
-
- `Tools: Bash, journalctl, ss, iptables`
-
-📦 [See both toolkits in one place](https://github.com/reyestech/Bash-AND-PowerShell-CML-Toolkit-For-Forensic-Analysis-and-Troubleshooting)
-
----
-
-
 # 🪟 **Azure Labs** </a>
 ## [**Azure SOC Lab – Sentinel SIEM + Honeynet**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md) 
 Deployed a cloud-based SIEM in Azure using Microsoft Sentinel with a honeynet of vulnerable VMs to attract, capture, and analyze live attacks; Configured detection rules and automated incident response playbooks with Logic Apps.
@@ -73,19 +52,40 @@ Built and managed a 3-node Kubernetes-AKS cluster to simulate production infrast
 
 ---
 
-# 🔄 **Automation-&-Remediation CLI Toolkits** 
+# 🧰 **Troubleshooting & Automation**
 
-## [**PowerShell & Bash Toolkit – CLI Troubleshooting & Automation**](https://github.com/reyestech/Bash-AND-PowerShell-CML-Toolkit-For-Forensic-Analysis-and-Troubleshooting) 
-A cross‑platform CLI toolkit combining PowerShell and Bash scripts for forensic analysis, system troubleshooting, and workflow automation across Windows and Linux environments.
+## [**PowerShell Toolkit: Windows Troubleshooting**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit)
+11 small scripts that answer support questions like "What happened, and when?" and "Is it the computer, the network, or the other end?" — In-Progress
 
- `Tools: PowerShell, Bash, Windows Event Logs, Sysinternals, ssh, syslog`
+ `Tools: PowerShell, Windows Event Logs, CIM, Registry, SFC/DISM`
 
-## [**PowerShell Toolkit – Automation Scripts for Troubleshooting and Forensic Triage**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) 
-- [ ] A collection of ready‑to‑run PowerShell scripts designed for rapid troubleshooting, automation, and safe forensic triage on Windows systems.
+<details>
+  <summary><strong>📋 Click to see all 11 scripts</strong></summary>
 
-## [**Bash Toolkit – Automation Scripts for Troubleshooting and Forensic Triage**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-) 
-- [ ] A set of Bash scripts focused on automated troubleshooting, log collection, and forensic triage in Linux environments.
+| Script | What it does |
+|---|---|
+| [Collect-EventLogs](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Collect-EventLogs.ps1) | Saves recent event logs to CSV |
+| [Get-SystemHealthSnapshot](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Get-SystemHealthSnapshot.ps1) | Shows CPU, memory, disk, uptime, and pending reboots |
+| [Test-NetworkConnectivity](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Test-NetworkConnectivity.ps1) | Checks name lookup, ping, and ports |
+| [Get-ProfileHealth](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Get-ProfileHealth.ps1) | Finds causes of an empty desktop |
+| [Get-ActiveConnections](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Get-ActiveConnections.ps1) | Lists open connections by program and user |
+| [Get-ListeningPorts](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Get-ListeningPorts.ps1) | Lists open ports and what's using them |
+| [Audit-LocalAdminMembers](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Audit-LocalAdminMembers.ps1) | Flags local admins to review |
+| [Detect-BruteForceLogons](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Detect-BruteForceLogons.ps1) | Finds repeated failed sign-ins |
+| [Export-WindowsFirewallRules](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Export-WindowsFirewallRules.ps1) | Saves firewall rules to compare later |
+| [Invoke-WindowsDefenderScan](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Invoke-WindowsDefenderScan.ps1) | Runs a Defender scan and shows what it finds |
+| [Run-SFCandDISM](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit/blob/main/Scripts/Run-SFCandDISM.ps1) | Repairs Windows system files |
 
+</details>
+
+## [**Bash Toolkit: Linux Troubleshooting**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-)
+Bash scripts for collecting logs, checking system health, and troubleshooting Linux.
+
+ `Tools: Bash, journalctl, ss, iptables`
+
+📦 [See both toolkits in one place](https://github.com/reyestech/Bash-AND-PowerShell-CML-Toolkit-For-Forensic-Analysis-and-Troubleshooting)
+
+---
 
 <img width="240" height="200" alt="14183485" src="https://github.com/user-attachments/assets/1d44e11f-bb2b-4a57-b36d-30f515ddf036" />
 
