@@ -51,6 +51,8 @@ Built and managed a 3-node Kubernetes-AKS cluster to simulate production infrast
 
  `Tools: Azure Kubernetes Service (AKS), Azure VMs, Microsoft Sentinel, YAML`
 
+<img width="300" height="160" alt="az cloud serve" src="https://github.com/user-attachments/assets/df3f1f5d-54fe-40f6-b768-6f248bb91bcc" />
+
 ---
 
 # 🔄 **Automation-&-Remediation CLI Toolkits** 
@@ -65,6 +67,10 @@ A cross‑platform CLI toolkit combining PowerShell and Bash scripts for forensi
 
 ## [**Bash Toolkit – Automation Scripts for Troubleshooting and Forensic Triage**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-) 
 - [ ] A set of Bash scripts focused on automated troubleshooting, log collection, and forensic triage in Linux environments.
+
+
+<img width="600" height="320" alt="az cloud serve" src="https://github.com/user-attachments/assets/df3f1f5d-54fe-40f6-b768-6f248bb91bcc" />
+
 
 ---
 
