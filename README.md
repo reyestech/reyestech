@@ -140,6 +140,7 @@ A step‑by‑step runbook demonstrating browser exploitation scenarios using th
 <details>
   <summary> Click to see what's coming soon!</summary>
   <ul>
+    <li><b>- 🖥️ FSLogix on Azure: break and fix a Windows user profile </b></li>
     <li><b>- 🔐 Threat Simulation Lab: Blue/Red Team simulation with detection response </b></li>
     <li><b>- 🧠 Python for Security Automation </b></li>
     <li><b>- 📶 All-in-One Portable Router: Docker-based  Raspberry Pi, VPN & Wireless Router with Pi-hole </b></li>
