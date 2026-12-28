@@ -38,7 +38,7 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 | Project | What it is | Status |
 |---|---|---|
 | 🧰 [**PowerShell Toolkit**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) | 11 small scripts for troubleshooting Windows | 🟡 Testing |
-| 🖥️ **FSLogix on Azure** | Break a Windows user profile on purpose, find the cause, and fix it | 🔵 Setting up |
+| 🖥️ [**FSLogix on Azure**](https://github.com/reyestech/FSLogix-Azure-Lab) | Break a Windows user profile on purpose, find the cause, and fix it | 🔵 Setting up |
 
 <details>
   <summary><strong>📋 Click to see all 11 PowerShell scripts</strong></summary>
