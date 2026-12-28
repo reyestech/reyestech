@@ -140,9 +140,9 @@ I put vulnerable VMs on the internet to attract real attacks, watched them in Mi
 <details>
   <summary> Click to see what's coming soon!</summary>
   <ul>
-    <li><b>- 🔐 Threat Simulation Lab: Blue/Red Team simulation with detection response </b></li>
-    <li><b>- 🧠 Python for Security Automation </b></li>
-    <li><b>- 📶 All-in-One Portable Router: Docker-based  Raspberry Pi, VPN & Wireless Router with Pi-hole </b></li>
+    <li><b>- 🔐 KQL & Python Scripts Runbook for Homelab Security Automation and AKS Backup Lab testing </b></li>
+    <li><b>- 🧠 Homelab Terraform and Kubernetes Lab Testing </b></li>
+    <li><b>- 📶 All-in-One Portable Router: Docker-based Raspberry Pi, VPN & Wireless Router with Pi-hole (UniFi Edition) </b></li>
   </ul>
 </details>
 
