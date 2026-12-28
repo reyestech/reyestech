@@ -118,6 +118,15 @@ I put vulnerable VMs on the internet to attract real attacks, watched them in Mi
 
 ---
 
+# 🏠 **Homelab**
+
+| Project | What it is | Status |
+|---|---|---|
+| [**Homelab Walkthroughs**](https://github.com/reyestech/Homelab-Walkthroughs) | Step-by-step runbooks for a Proxmox server and Pi-hole ad blocking | 🔵 Planned |
+| [**Open LLM Runbook**](https://github.com/reyestech/Homelab-Open-LLM-Runbook) | Run an open AI model at home that checks my homelab every night and explains what's wrong | 🔵 Planned |
+
+---
+
 ### 🔨—**Upcoming Projects** 
 
 <details>
