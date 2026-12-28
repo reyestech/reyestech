@@ -4,23 +4,21 @@
 <h2 align="left">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code+Medium&size=35&duration=3500&color=2A8BF7&repeat=false&random=false&width=445&lines=%22Hello%2C+World!%22;Welcome%2C" alt="Typing SVG" />
 
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code+Medium&size=35&duration=3500&pause=1000&color=2A8BF7&repeat=false&random=false&width=600&lines=+++++++++++++++++++++++++++++++++++;Checkout+my+projects.;Networking+Labs+%F0%9F%9B%9C;Cybersecurity+Portfolio%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code+Medium&size=35&duration=3500&pause=1000&color=2A8BF7&repeat=false&random=false&width=600&lines=+++++++++++++++++++++++++++++++++++;Check+out+my+projects.;Networking+Labs+%F0%9F%9B%9C;Cybersecurity+Portfolio%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
 
 </h2>
 
 
 
 <h1 align="center"> Cloud & Infrastructure | Digital Forensics | Cyber Labs </h1>
-<p align="center"><strong> 🔐 Securing Systems 🔁 Automating Workflows ⚙️ Troubleshooting Tools 🏠 Homelabing 🧱 Building Resilient Infrastructure </strong></p>
+<p align="center"><strong> 🔐 Securing Systems 🔁 Automating Workflows ⚙️ Troubleshooting Tools 🏠 Homelabbing 🧱 Building Resilient Infrastructure </strong></p>
 
 ---
 
 # 🎖️ About Me 🧑🏿‍💻
 ### **Hi, I'm Hector!** 👋
 
-I’m a U.S.-based IT professional— 
-
-Passion for building, securing, and automating resilient cloud and hybrid infrastructures. I enjoy developing tools and techniques that streamline workflows and enhance automation across systems, primarily within the Microsoft Azure ecosystem.
+I’m a U.S.-based IT professional with a passion for building, securing, and automating resilient cloud and hybrid infrastructures. I enjoy developing tools and techniques that streamline workflows and enhance automation across systems, primarily within the Microsoft Azure ecosystem.
 
 I believe the best way to learn technology is by building, breaking, fixing, and improving!
 
@@ -31,36 +29,20 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 <p align="center">
     
   <img src="https://github.com/user-attachments/assets/94b6696a-d14a-4606-8a94-30e5a8ae9daa" alt="cc563a569dbad4f615e5a45c1c99f6c9" width="300"/>
+</p>
 
 ---
 
-# 🪟 **Azure Labs** </a>
-## [**Azure SOC Lab – Sentinel SIEM + Honeynet**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md) 
-Deployed a cloud-based SIEM in Azure using Microsoft Sentinel with a honeynet of vulnerable VMs to attract, capture, and analyze live attacks; Configured detection rules and automated incident response playbooks with Logic Apps.
+# 🚧 **What I'm Working On Now**
 
- `Tools: Microsoft Sentinel, Azure VMs, Logic Apps, PowerShell, KQL`
-
-
-📦[**KQL Queries Sheet – Azure Honeynet Lab**](https://github.com/reyestech/KQL-Queries-Sheet-For-Azure-Honeynet-Lab/edit/main/README.md) A curated, portfolio‑focused KQL query sheet built for my Azure Honeynet SOC lab, providing reusable hunts and detection examples across Sentinel/Log Analytics to support investigation, validation, and security monitoring.
-
-## [**Kubernetes on Azure – Multi-Node AKS Cluster & Bare-Metal Migration Runbook**](https://github.com/reyestech/azure-kubernetes-hlab)</p>
-Built and managed a 3-node Kubernetes-AKS cluster to simulate production infrastructure. Implemented pod-level security policies, spod security policies, scaling, and log integration with Microsoft Sentinel. — In-Progress
-
- `Tools: Azure Kubernetes Service (AKS), Azure VMs, Microsoft Sentinel, YAML`
-
-<img width="400" height="200" alt="az cloud serve" src="https://github.com/user-attachments/assets/df3f1f5d-54fe-40f6-b768-6f248bb91bcc" />
-
----
-
-# 🧰 **Troubleshooting & Automation**
-
-## [**PowerShell Toolkit: Windows Troubleshooting**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit)
-11 small scripts that answer support questions like "What happened, and when?" and "Is it the computer, the network, or the other end?" — In-Progress
-
- `Tools: PowerShell, Windows Event Logs, CIM, Registry, SFC/DISM`
+| Project | What it is | Status |
+|---|---|---|
+| 🧰 [**PowerShell Toolkit**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) | 11 small scripts for troubleshooting Windows | 🟡 Testing |
+| 🖥️ **FSLogix on Azure** | Break a Windows user profile on purpose, find the cause, and fix it | 🔵 Setting up |
+| ☸️ [**Kubernetes on Azure**](https://github.com/reyestech/azure-kubernetes-hlab) | Three-node AKS cluster, with a plan to move it to my homelab | 🟡 In progress |
 
 <details>
-  <summary><strong>📋 Click to see all 11 scripts</strong></summary>
+  <summary><strong>📋 Click to see all 11 PowerShell scripts</strong></summary>
 
 | Script | What it does |
 |---|---|
@@ -78,60 +60,59 @@ Built and managed a 3-node Kubernetes-AKS cluster to simulate production infrast
 
 </details>
 
-## [**Bash Toolkit: Linux Troubleshooting**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-)
-Bash scripts for collecting logs, checking system health, and troubleshooting Linux.
+---
 
- `Tools: Bash, journalctl, ss, iptables`
+# ⭐ **Project Spotlight**
 
-📦 [See both toolkits in one place](https://github.com/reyestech/Bash-AND-PowerShell-CML-Toolkit-For-Forensic-Analysis-and-Troubleshooting)
+## 🛡️ [**Azure SOC Lab: Sentinel SIEM + Honeynet**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md)
+I put vulnerable VMs on the internet to attract real attacks, watched them in Microsoft Sentinel, then locked everything down and measured the difference.
+
+| In 24 hours | 🔓 Before | 🔒 After |
+|---|---|---|
+| Windows security events | 221,542 | **84** |
+| Linux log events | 2,310 | **2** |
+| Security alerts | 4 | **0** |
+| Sentinel incidents | 662 | **0** |
+
+ `Microsoft Sentinel` `Defender for Cloud` `Logic Apps` `KQL`
+
+👉 [**See the full project**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md) &nbsp; | &nbsp; 📦 [See the KQL queries](https://github.com/reyestech/KQL-Queries-Sheet-For-Azure-Honeynet-Lab)
+
+<img width="400" height="200" alt="az cloud serve" src="https://github.com/user-attachments/assets/df3f1f5d-54fe-40f6-b768-6f248bb91bcc" />
 
 ---
+
+# 🧰 **Troubleshooting & Automation**
+
+| Project | What it is | Tools |
+|---|---|---|
+| [**PowerShell Toolkit**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) | Windows scripts for event logs, system health, network checks, and user profiles | PowerShell, Event Logs, SFC/DISM |
+| [**Bash Toolkit**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-) | Linux scripts for logs, system health, and troubleshooting | Bash, journalctl, ss, iptables |
 
 <img width="240" height="200" alt="14183485" src="https://github.com/user-attachments/assets/1d44e11f-bb2b-4a57-b36d-30f515ddf036" />
 
+---
+
+# 🕵️ **Blue Team**
+
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Splunk: Ransomware Investigation**](https://github.com/reyestech/Splunk-Ransomware) | Found the first infected computer and traced the attack from a USB drive to file encryption | Splunk, Suricata, Sysmon |
+| [**Splunk: Website Defacement**](https://github.com/reyestech/Splunk-Web-Site-Defacement) | Followed an attacker from the first scan to the uploaded file | Splunk, Suricata, VirusTotal |
+| [**Elastic SIEM Runbook – Ubuntu Update**](https://github.com/reyestech/Runbook-Elastic-SIEM) | Collected Windows and Linux logs in one place, then tested it with attacks from Kali Linux | Elasticsearch, Logstash, Kibana |
+| [**OpenVAS: Vulnerability Management**](https://github.com/reyestech/Openvas) | Scanned a Windows PC, found 107 vulnerabilities, and cut them by 91% | OpenVAS, Azure, Windows 10 |
+| [**Sentinel KQL Toolkit**](https://github.com/reyestech/Azure-Sentinel-KQL-SIEM-Toolkit) | Queries for spotting suspicious sign-ins, PowerShell use, and data leaving the network | Microsoft Sentinel, KQL |
 
 ---
 
-# 🕵️ **Blueteam** 
-    
-## [**Splunk SOC Lab: Website Defacement Analysis & Remediation**](https://github.com/reyestech/Splunk-Web-Site-Defacement) 
-Splunk-based Webattack incident response runbook. Traced attacker path (scanner → Joomla exploit → brute-force → uploaded payload) and documented remediation steps.
+# 🥷 **Red Team**
 
-  `Tools: Splunk, Suricata, VirusTotal, AlienVault OTX`
-
-## [**Splunk SOC Lab: Ransomware Investigation & Response**](https://github.com/reyestech/Splunk-Ransomware) 
-Splunk-based Ransomware incident response runbook. Analyzed ransomware activity with Splunk and Suricata, identified patient-zero host, tracked USB-to-encryption chain, and built detection dashboards/playbooks.
-
- `Tools: Splunk, Suricata, Sysmon, WinRegistry`
-
-## [**Elastic SIEM Runbook – 2025 Ubuntu Update**](https://github.com/reyestech/Runbook-Elastic-SIEM/edit/main/README.md)
-A concise runbook documenting the deployment of an ELK stack for centralized security monitoring, featuring Kibana dashboards and Active Directory integration. 
-
- `Tools: Elastic Stack (ELK), Kibana, Active Directory`
-
----
-
-# 🥷 **Red Teaming** 
-    
-## [**Recon to Exploitation – Metasploit Pentest**](https://github.com/reyestech/Nmap-Metasploit-Penetration-Testing-Report) 
-An end‑to‑end penetration testing walkthrough covering reconnaissance, exploitation, and post‑exploitation using Nmap and Metasploit.
-
-   `Tools: Nmap, Metasploit, msfvenom, Kali Linux`
-
-## [**Hashcat Runbook – Password Cracking**](https://github.com/reyestech/Hashcat/tree/main) 
-A hands‑on runbook demonstrating password and NTLM hash analysis using Hashcat in a controlled Kali Linux environment.
-
- `Tools: Hashcat, Kali Linux, NTLM Hashes`
-
-## [**NMAP Runbook**](https://github.com/reyestech/NMAP-Runbook) 
-A comprehensive guide to network discovery and vulnerability assessment using Nmap for reconnaissance and attack surface mapping.
-
- `Tools: Nmap, Kali Linux`
-
-## [**BeEF – Browser Exploitation Runbook**](https://github.com/reyestech/BeEF-Browser-Exploitation-Framework-Runbook/blob/main/README.md) 
-A step‑by‑step runbook demonstrating browser exploitation scenarios using the BeEF framework in a controlled lab environment.
-
-   `Tools: BeEF, Kali Linux, Firefox`
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Metasploit Pentest**](https://github.com/reyestech/Nmap-Metasploit-Penetration-Testing-Report) | Full penetration test in a lab, from first scan to admin access | Nmap, Metasploit, Kali Linux |
+| [**Hashcat**](https://github.com/reyestech/Hashcat/tree/main) | Password and NTLM hash cracking in a lab | Hashcat, Kali Linux |
+| [**NMAP Runbook**](https://github.com/reyestech/NMAP-Runbook) | Finding devices and open ports on a network | Nmap, Kali Linux |
+| [**BeEF Runbook**](https://github.com/reyestech/BeEF-Browser-Exploitation-Framework-Runbook/blob/main/README.md) | Browser attack scenarios in a lab | BeEF, Kali Linux |
 
 ---
 
@@ -140,7 +121,6 @@ A step‑by‑step runbook demonstrating browser exploitation scenarios using th
 <details>
   <summary> Click to see what's coming soon!</summary>
   <ul>
-    <li><b>- 🖥️ FSLogix on Azure: break and fix a Windows user profile </b></li>
     <li><b>- 🔐 Threat Simulation Lab: Blue/Red Team simulation with detection response </b></li>
     <li><b>- 🧠 Python for Security Automation </b></li>
     <li><b>- 📶 All-in-One Portable Router: Docker-based  Raspberry Pi, VPN & Wireless Router with Pi-hole </b></li>
@@ -155,7 +135,7 @@ A step‑by‑step runbook demonstrating browser exploitation scenarios using th
 
 🔒 [CompTIA CySA+](https://github.com/reyestech/CySACert/blob/de4697c06c882f5b9bc2b1f60aecb32d2ea2ef20/README.md) | 🔑 [CompTIA Security+](https://github.com/reyestech/Comptia-Sec-Cert-Image/tree/main) | 🌐 [CompTIA Network+](https://github.com/reyestech/Network-) | 💻 [CompTIA A+](https://github.com/reyestech/ComptiA-_Cert/blob/main/README.md)
 
-📊 [Google Cybersecurity Professional Certificate](https://github.com/reyestech/Google-Cybersecurity-Professional-Certificate/tree/main) | ☁️ [AWS Certified Cloud Practitioner](https://github.com/reyestech/AWS-Certified-Cloud-Practitioner-Cert)  | 
+📊 [Google Cybersecurity Professional Certificate](https://github.com/reyestech/Google-Cybersecurity-Professional-Certificate/tree/main) | ☁️ [AWS Certified Cloud Practitioner](https://github.com/reyestech/AWS-Certified-Cloud-Practitioner-Cert) (expired Aug 2025)
 
 
 #### 📫 Connect with Me 
