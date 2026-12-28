@@ -89,8 +89,6 @@ I put vulnerable VMs on the internet to attract real attacks, watched them in Mi
 | [**PowerShell Toolkit**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) | Windows scripts for event logs, system health, network checks, and user profiles | PowerShell, Event Logs, SFC/DISM |
 | [**Bash Toolkit**](https://github.com/reyestech/Bash-Linux-Troubleshoot-and-Automation-Toolkit-) | Linux scripts for logs, system health, and troubleshooting | Bash, journalctl, ss, iptables |
 
-<img width="240" height="200" alt="14183485" src="https://github.com/user-attachments/assets/1d44e11f-bb2b-4a57-b36d-30f515ddf036" />
-
 ---
 
 # 🕵️ **Blue Team**
