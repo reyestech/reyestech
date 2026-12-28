@@ -39,7 +39,6 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 |---|---|---|
 | 🧰 [**PowerShell Toolkit**](https://github.com/reyestech/PowerShell-Win-Troubleshoot-Toolkit) | 11 small scripts for troubleshooting Windows | 🟡 Testing |
 | 🖥️ **FSLogix on Azure** | Break a Windows user profile on purpose, find the cause, and fix it | 🔵 Setting up |
-| ☸️ [**Kubernetes on Azure**](https://github.com/reyestech/azure-kubernetes-hlab) | Three-node AKS cluster, with a plan to move it to my homelab | 🟡 In progress |
 
 <details>
   <summary><strong>📋 Click to see all 11 PowerShell scripts</strong></summary>
@@ -62,7 +61,7 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 
 ---
 
-# ⭐ **Project Spotlight**
+# ☁️ **Azure Labs**
 
 ## 🛡️ [**Azure SOC Lab: Sentinel SIEM + Honeynet**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md)
 I put vulnerable VMs on the internet to attract real attacks, watched them in Microsoft Sentinel, then locked everything down and measured the difference.
@@ -77,6 +76,11 @@ I put vulnerable VMs on the internet to attract real attacks, watched them in Mi
  `Microsoft Sentinel` `Defender for Cloud` `Logic Apps` `KQL`
 
 👉 [**See the full project**](https://github.com/reyestech/Azure-SOC-Sentinel-Honeynet-Detection-Lab-/blob/main/README.md) &nbsp; | &nbsp; 📦 [See the KQL queries](https://github.com/reyestech/KQL-Queries-Sheet-For-Azure-Honeynet-Lab)
+
+## ☸️ [**Kubernetes on Azure**](https://github.com/reyestech/azure-kubernetes-hlab)
+🟡 **In progress:** a three-node AKS cluster, with a plan to move it to my homelab.
+
+ `Azure Kubernetes Service (AKS)` `kubectl` `Helm` `YAML`
 
 <img width="400" height="200" alt="az cloud serve" src="https://github.com/user-attachments/assets/df3f1f5d-54fe-40f6-b768-6f248bb91bcc" />
 
