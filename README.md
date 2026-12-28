@@ -33,7 +33,7 @@ I believe the best way to learn technology is by building, breaking, fixing, and
 
 ---
 
-# 🚧 **What I'm Working On Now**
+# 🚧 **What I'm Working On Next**
 
 | Project | What it is | Status |
 |---|---|---|
