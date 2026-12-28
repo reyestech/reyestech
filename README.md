@@ -95,6 +95,14 @@ I put vulnerable VMs on the internet to attract real attacks, watched them in Mi
 
 ---
 
+# 🤖 **Copilot & AI Agents**
+
+| Project | What it is | Status |
+|---|---|---|
+| [**DAVID X**](https://github.com/reyestech/DAVID-X-MCP-Agent-Design) | My design for a team of AI agents that gets a data center ticket ready, with MCP tools that won't let them guess | 🟡 Design + demo |
+
+---
+
 # 🕵️ **Blue Team**
 
 | Project | Highlights | Tools |
